@@ -1,0 +1,4 @@
+Group 12 Billing Report
+Total Sales: 3500.00
+Average    : 1166.67
+Max Sale   : 1500.00
